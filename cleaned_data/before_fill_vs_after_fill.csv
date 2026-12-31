@@ -1,0 +1,15 @@
+State/UT,0,0
+District,0,0
+Population,4.6875,0.15625
+Male,4.6875,0.15625
+Female,5.15625,0
+Literate,5.625,0.3125
+Literate_Male,4.84375,0.3125
+Literate_Female,4.21875,0.3125
+Households_Rural,6.5625,0.9375
+Households_Urban,5.15625,0.46875
+Households,5,0.78125
+Young_and_Adult,4.84375,0.625
+Middle_Aged,4.6875,0.9375
+Senior_Citizen,4.84375,1.25
+Age_Not_Stated,5.46875,0.46875
